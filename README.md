@@ -15,12 +15,13 @@
 
 ## 🧠 About Me
 
-- 📖 I'm a B. Tech Computer Science and Engineering graduate from KIIT University.
-- 🤖 Focused on **ML, DL, Data Science, Robotics & Intelligent systems**.
-- ⏳ Currently revisiting core CS Fundamentals like **DSA, DBMS** etc.
-- 🎯 Actively seeking **ML Engineer / Data Science / Robotics Engineer** roles & internships for 2026 — open to **SDE / Data Analyst / Python Developer / GET** roles where I can build real engineering depth and contribute meaningfully from day one.
-- 🤝 Open to **collaborations** on ML, Robotics, or AI-driven open-source projects.
-- **Hobbies:** 🎨 Painting / Art, 📸 Photography, 📚 Reading, 🎵 Music, ✂️ Crafting, ⚽ Sports, 🧩 Puzzles, 🌍 Traveling, 🤔 Philosophy, 🧠 Psychology, 🔭 Stargazing etc.
+- 🎓 B.Tech graduate in Computer Science and Engineering from KIIT University.
+- 🤖 Interested in Artificial Intelligence, Machine Learning, Deep Learning, Robotics and Intelligent Systems, particularly the intersection of AI and physical systems.
+- 🛠️ Enjoy building practical projects involving Python, data-driven applications, machine learning and embedded systems.
+- 🧩 Interested in solving complex technical problems through analytical thinking, experimentation and hands-on engineering.
+- 🔬 Exploring the intersection of AI and Robotics, with a long-term interest in Embodied AI and intelligent autonomous systems.
+- 🤝 Open to collaborating on interesting AI/ML, Robotics and open-source engineering projects.
+- 🎨 Beyond technology, I enjoy art, photography, reading, music, puzzles, sports, travelling and exploring different places, philosophy and psychology.
 
 ---
 
