@@ -30,7 +30,7 @@
 | Area | Current interests |
 |------|-------------------|
 | **AI & Machine Learning** | Applied ML, deep learning foundations, unsupervised learning, forecasting and model evaluation |
-| **Python & Backend Engineering** | Python applications, REST APIs, data pipelines, modular design and automated testing |
+| **Python & Backend Engineering**   |  Python applications, REST APIs, data pipelines, modular design and automated testing |
 | **Robotics & Embedded Systems** | Microcontrollers, sensor integration, actuator control and hardware-software integration |
 
 ---
